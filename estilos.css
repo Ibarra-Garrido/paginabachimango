@@ -1,0 +1,257 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("img/fondo-mango.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  text-align: center;
+  position: relative; /* 🔥 IMPORTANTE para posicionar el logo */
+}
+
+nav a {
+  color: yellow;
+  margin: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: orange;
+  transform: scale(1.1);
+}
+
+/* =========================
+   LOGO SUPERIOR DERECHO (NUEVO)
+========================= */
+
+.logo-superior {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  width: 80px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+}
+
+.logo-superior:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+/* =========================
+   HERO MODERNO (NUEVO)
+========================= */
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px;
+}
+
+.hero-card {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 700px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  animation: fadeIn 1.5s ease;
+}
+
+.hero-card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.hero-card button {
+  font-size: 16px;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg, orange, #ff5e00);
+  color: white;
+  transition: 0.3s;
+}
+
+.hero-card button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px orange;
+}
+
+/* TABLA */
+table {
+  width: 80%;
+  margin: 20px auto;
+  background: white;
+  color: black;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+th {
+  background: orange;
+  color: white;
+}
+
+/* CENTRADO GENERAL */
+center {
+  text-align: center;
+}
+
+/* TÍTULOS */
+h1, h2 {
+  text-align: center;
+}
+
+/* VIDEO */
+video {
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  max-width: 90%;
+}
+
+/* AUDIO */
+audio {
+  width: 300px;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* =========================
+   IMAGEN INTERCAMBIABLE
+========================= */
+
+#imagenCambiante {
+  width: 350px;
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#imagenCambiante:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   BOTÓN GENERAL
+========================= */
+
+button {
+  padding: 12px 20px;
+  background: orange;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: darkorange;
+  transform: scale(1.1);
+}
+
+/* animación al presionar */
+#btnCambiarImagen.presionado {
+  transform: scale(0.92);
+}
+
+/* =========================
+   GALERÍA MEJORADA
+========================= */
+
+.grid-galeria img {
+  transition: transform 0.4s ease, filter 0.3s ease;
+  filter: brightness(90%);
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.15);
+  filter: brightness(120%);
+}
+
+/* =========================
+   CARRUSEL TEXTO
+========================= */
+
+.carrusel {
+  font-size: 26px;
+  font-weight: bold;
+  color: yellow;
+  text-shadow: 0 0 10px orange;
+  transition: opacity 0.3s;
+}
+
+/* =========================
+   CARRUSEL DE IMÁGENES (NUEVO)
+========================= */
+
+.carrusel-fotos {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.contenedor-carrusel {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.contenedor-carrusel img {
+  width: 180px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.contenedor-carrusel img:hover {
+  transform: scale(1.1);
+  filter: brightness(120%);
+}
+
+/* ANIMACIÓN GENERAL */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
